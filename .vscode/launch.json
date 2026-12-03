@@ -6,7 +6,7 @@
       "name": "Run Pokemon Game",
       "request": "launch",
       "mainClass": "pokemon.Jeu_Pokemon",
-      "vmArgs": "--module-path \"path" --add-modules javafx.controls,javafx.fxml",
+      "vmArgs": "--module-path \"path of javafx-sdk" --add-modules javafx.controls,javafx.fxml",
       "preLaunchTask": "build-java-with-resources"
     }
   ]
