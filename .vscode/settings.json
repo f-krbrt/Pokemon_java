@@ -2,6 +2,6 @@
   "java.project.outputPath": "bin",
   "java.project.referencedLibraries": [
     "lib/**/*.jar",
-    "path"
+    "path of javafx-sdk"
   ]
 }
